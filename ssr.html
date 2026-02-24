@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>SSR Example</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="app">
+
+    <div class="header">
+      <h1>Client-Side vs Server-Side Rendering</h1>
+      <p>Learn how web content is rendered and the difference between SSR and CSR</p>
+    </div>
+
+    <div class="intro">
+      <h2 class="section-lines">
+        <span>Why Rendering Strategy Matters</span>
+      </h2>
+      <p>
+        Rendering approaches shape performance, SEO, and user experience.
+        Below is a comparison of how Server-Side Rendering and Client-Side Rendering work in practice.
+      </p>
+    </div>
+
+    <div class="container">
+      <div class="cards">
+        <div class="card">
+          <div class="card-header">
+            <h2>Server-Side Rendering (SSR)</h2>
+            <img class="icon" src="images/ssr.png" alt="Server-Side Rendering Icon">
+          </div>
+          <hr>
+          <p>
+            In SSR, all content is generated on the server and sent as full HTML.
+            Users see the page content immediately. It works even if JavaScript is disabled.
+            Search engines can read all the content directly from the HTML.
+          </p>
+          <a class="button" href="https://developer.mozilla.org/en-US/docs/Glossary/SSR">Learn More</a>
+        </div>
+
+        <div class="card csr">
+          <div class="card-header">
+            <h2>Client-Side Rendering (CSR)</h2>
+            <img class="icon" src="images/csr.png" alt="Client-Side Rendering Icon">
+          </div>
+          <hr>
+          <p>
+            In CSR, the page initially loads an empty container. JavaScript generates
+            the content in the browser after the page loads. Users may see a blank
+            screen until the content appears, and the page depends on JavaScript to work.
+          </p>
+          <a class="button" href="https://developer.mozilla.org/en-US/docs/Glossary/CSR">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="analysis">
+      <h2 class="section-lines">
+        <span>SSR vs CSR Analysis</span>
+      </h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>SSR</th>
+            <th>CSR</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Performance</td>
+            <td>Fast first paint, low JS impact</td>
+            <td>Slower first paint, heavy JS impact</td>
+          </tr>
+          <tr>
+            <td>SEO</td>
+            <td>Full content in HTML, fully indexable</td>
+            <td>Minimal HTML, JS required</td>
+          </tr>
+          <tr>
+            <td>User Experience</td>
+            <td>Immediate content, works without JS</td>
+            <td>Blank screen until JS runs</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <div class="footer">© 2026 Web Rendering Project by Monika Kolev</div>
+
+  </div>
+</body>
+
+</html>
